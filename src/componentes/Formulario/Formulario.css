@@ -1,0 +1,14 @@
+.formulario{
+    padding: 40px 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.formulario form{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    padding: 40px 80px;
+    border: 1px solid rgba(0, 0, 0, 0.144);
+    background-color: #F6F6F6;
+}
